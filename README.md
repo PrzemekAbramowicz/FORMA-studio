@@ -26,6 +26,8 @@ A Polish-language portfolio site for a fictional architecture and interior desig
 
 ## Preview
 
+[Live site](https://forma-studio-mu-nine.vercel.app/)
+
 ![Desktop preview of FORMA Studio](docs/screenshots/desktop-preview.png)
 
 [Full desktop page](docs/screenshots/desktop.jpg) · [Mobile preview](docs/screenshots/mobile-preview.png) · [Full mobile page](docs/screenshots/mobile.jpg)
