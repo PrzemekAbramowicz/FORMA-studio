@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="152" viewBox="0 0 428 152" role="img" aria-labelledby="title">
+  <title id="title">FORMA Studio</title>
+  <g fill="none" stroke="#242420" stroke-width="5.6" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M22 94V18h54M22 52h43"/>
+    <ellipse cx="129" cy="56" rx="35" ry="39"/>
+    <path d="M186 94V18h29c19 0 29 9 29 23s-10 23-29 23h-29m27 0 34 30"/>
+    <path d="M270 94V18l32 48 32-48v76m21 0 29-78 29 78m-49-25h40"/>
+  </g>
+  <g fill="none" stroke="#555e47" stroke-width="2.3" stroke-linecap="square">
+    <path d="M32 120H22v8h10v8H22m22-16h12m-6 0v16m18-16v16h11v-16m13 16v-16h6l6 4v8l-6 4zm24-16v16m14-16h12v16h-12z"/>
+  </g>
+</svg>
